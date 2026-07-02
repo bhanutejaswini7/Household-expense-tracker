@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Household Expense Tracker is a menu-driven Python application that helps users record, manage, and analyze household expenses. It stores expense data in CSV files, provides spending summaries, tracks budgets, and generates visualizations for better financial insights.
+The Household Expense Tracker is a menu-driven Python application that helps users record, manage, and analyze household expenses. It stores expense data in CSV files, provides spending summaries, tracks budgets, and generates visualizations.
 
 ## Features
 
